@@ -29,26 +29,27 @@ If you face any issues while setting up your development environment, open a sui
  
 ## Getting started
 
-1. After installing all the pre-requisites, either download this repository, or clone it using: 
-```
-$ git clone https://github.com/BurraAbhishek/VirtualElections.git
-```
-Clone the repository to the project folder.
-    - If you're using `XAMPP`, clone it to `XAMPP\htdocs` folder.
-    - If you're using `WampServer`, clone it to `wamp\www` or `wamp64\www` depending on the installed version (32-bit or 64-bit) of WampServer.
+1. Install all the above prerequisites and note the repository location:
+    - If you're using `XAMPP`, clone the repository to `XAMPP\htdocs` folder.
+    - If you're using `WampServer`, clone the repository to `wamp\www` or `wamp64\www` depending on the installed version (32-bit or 64-bit) of WampServer.
+    - For all other web servers, clone it to the respective project folder.
 
-2. Start your web server. 
+2. After installing all the pre-requisites, either download this repository, or clone it to the above location using: 
+```
+> git clone https://github.com/BurraAbhishek/VirtualElections.git
+```
+3. Start your web server. 
     - If you're using `XAMPP`, Start `Apache` and `MySQL` modules.
     - If you're using `WampServer`, start all services and ensure that the system tray icon is **green**.
 
-3. Open a web browser, and type `localhost`. If a welcome screen appears, then your local web server was successfully installed.
+4. Open a web browser, and type `localhost`. If a welcome screen appears, then your local web server was successfully installed.
 
-4. Navigate to PHPMyAdmin (This instruction applies if you have PHPMyAdmin, XAMPP or WampServer installed). Otherwise, open your SQL Database manager.
+5. Navigate to PHPMyAdmin (This instruction applies if you have PHPMyAdmin, XAMPP or WampServer installed). Otherwise, open your SQL Database manager.
 
-5. Go to 'Import'. We have to import the database. 
+6. Go to 'Import'. We have to import the database. 
  
-6. Navigate to the project directory and go to `\src\db\virtualelection.sql`. This is where our database is stored. Leave all other settings unchanged (for PHPMyAdmin, otherwise, it depends on your SQL Database manager) and select `Go`. (Import the database).
+7. Navigate to the project directory and go to `\src\db\virtualelection.sql`. This is where our database is stored. Leave all other settings unchanged (for PHPMyAdmin, otherwise, it depends on your SQL Database manager) and select `Go`. (Import the database).
 
-7. Verify that the database is imported by checking if there is a database called `virtualelection`. If you can see the database (assuming that you don't already have a database called `virtualelection` before all this setup), the import is successful.
+8. Verify that the database is imported by checking if there is a database called `virtualelection`. If you can see the database (assuming that you don't already have a database called `virtualelection` before all this setup), the import is successful.
 
-8. Type `localhost/VirtualElections/src/main.html` in the address bar of your browser (the location of the repository, assuming that the folder is called `VirtualElections`. If you can see the main page, then you're all ready!
+9. Type `localhost/VirtualElections/src/main.html` in the address bar of your browser (the location of the repository, assuming that the folder is called `VirtualElections`. If you can see the main page, then you're all ready!
