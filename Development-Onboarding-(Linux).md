@@ -35,7 +35,10 @@ In this example, we will assume that XAMPP was used. Instructions will vary depe
 9. Now go to `localhost/<Repository>/src/main.html`. Replace `<Repository>` with the name of the repository stored in htdocs.
 10. Go to `localhost/phpmyadmin`. In your file explorer, go to the location of the cloned/downloaded repository. Import the SQL database from `/src/db/virtualelection.sql`. Leave all settings unchanged, and import the database.
 11. Now, you can test your application by navigating to main.html as described in Step 9.
+
 If all goes well, you'll see a home page. Don't forget to customize the body as much as you want!
+
+To stop the XAMPP webserver, the command is `sudo /opt/lampp/lampp stop`.
 
 ### NOTE:
 Ensure that you execute `chmod 777 -R htdocs` before opening localhost in your web browser. Otherwise, any site that you want to test will return a 403 error.
