@@ -29,10 +29,12 @@ In this example, we will assume that XAMPP was used. Instructions will vary depe
 3. Change permissions to the installer using `chmod 755 <Installer>`. Replace `<Installer>` with the name of the .run file while typing the command in your terminal. The file will be of type `xampp-linux-*-installer.run`.
 4. Run `sudo ./<Installer>`. Replace installer with the name of the file as described above, and type your password when prompted.
 5. Keep all settings unchanged while installing XAMPP. You may, however, uncheck `Learn more about Bitnami for XAMPP` if you want.
-6. Go to `/opt/lampp/lampp/` and run `chmod 777 -R htdocs`. Then go to `htdocs` folder. 
+6. Go to `/opt/lampp/` and run `chmod 777 -R htdocs`. Then go to `htdocs` folder. 
 7. Either download this repository or clone this repository using `$ git clone https://github.com/BurraAbhishek/VirtualElections.git`
 8. To start XAMPP, the command is `sudo /opt/lampp/lampp start`.
-9. Now go to `localhost/<Repository>/src/main.html`. Replace `<repository>` with the name of the repository stored in htdocs.
+9. Now go to `localhost/<Repository>/src/main.html`. Replace `<Repository>` with the name of the repository stored in htdocs.
+10. Go to `localhost/phpmyadmin`. In your file explorer, go to the location of the cloned/downloaded repository. Import the SQL database from `/src/db/virtualelection.sql`. Leave all settings unchanged, and import the database.
+11. Now, you can test your application by navigating to main.html as described in Step 9.
 If all goes well, you'll see a home page. Don't forget to customize the body as much as you want!
 
 ### NOTE:
