@@ -52,4 +52,6 @@ If you face any issues while setting up your development environment, open a sui
 
 8. Verify that the database is imported by checking if there is a database called `virtualelection`. If you can see the database (assuming that you don't already have a database called `virtualelection` before all this setup), the import is successful.
 
-9. Type `localhost/VirtualElections/src/main.html` in the address bar of your browser (the location of the repository, assuming that the folder is called `VirtualElections`. If you can see the main page, then you're all ready!
+9. From the project directory, go to `\src\db\` and verify that all database details in `dbconfig.php` and the name of each table in `tablesconfig.php` is correct. If not, change the details as required.
+
+10. Type `localhost/VirtualElections/src/index.html` in the address bar of your browser (the location of the repository, assuming that the folder is called `VirtualElections`. If you can see the main page, then you're all ready!
