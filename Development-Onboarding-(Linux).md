@@ -14,7 +14,7 @@ The following instructions outline how to set up your development environment on
     - There are many popular text editors, including `vim`, `nano`, `gedit`, `sublime text` etc. You can install any text editor of your choice.
     - Alternatively you might want to install an IDE to write code easily. You can install any IDE of your choice.
 2. Web Browser
-    - If you already have a modern version of Google Chrome or Mozilla Firefox, you can skip this step.
+    - If you already have a modern version of Google Chrome, Mozilla Firefox, or any other modern web browser, you can skip this step.
     - Otherwise, it is recommended to install any of these browser(s). You might need them for day-to-day browsing activities, so think about it!
 3. A web server
     - For those who are new to SQL-based website development, [XAMPP](https://www.apachefriends.org/index.html) and LAMP stack are two very popular choices. You can install any one of them and get started.
@@ -33,9 +33,8 @@ In this example, we will assume that XAMPP was used. Instructions will vary depe
 7. Either download this repository or clone this repository using `$ git clone https://github.com/BurraAbhishek/VirtualElections.git`
 8. To start XAMPP, the command is `sudo /opt/lampp/lampp start`.
 9. Now go to `localhost/<Repository>/src/main.html`. Replace `<Repository>` with the name of the repository stored in htdocs.
-10. Go to `localhost/phpmyadmin`. In your file explorer, go to the location of the cloned/downloaded repository. Import the SQL database from `/src/db/virtualelection.sql`. Leave all settings unchanged, and import the database.
-11. From the project directory, go to `/src/db/` and verify that all database details in `dbconfig.php` and the name of each table in `tablesconfig.php` is correct. If not, change the details as required.
-12. Now, you can test your application by navigating to index.html as described in Step 9.
+10. Go to `localhost/VirtualElections/src/db/dbsetup.php` to setup your database.
+11. Go to `localhost/VirtualElections/src` to get started.
 
 If all goes well, you'll see a home page. Don't forget to customize the body as much as you want!
 
