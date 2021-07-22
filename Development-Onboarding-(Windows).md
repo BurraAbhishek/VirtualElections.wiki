@@ -19,7 +19,7 @@ If you face any issues while setting up your development environment, open a sui
     - You don't really require a text editor. Notepad is pre-installed with Windows. You can skip this step.
     - Alternatively you might want to install an IDE to write code easily. You can install any IDE of your choice.
 2. Web Browser
-    - If you already have a modern version of Google Chrome, Microsoft Edge (Chromium), Internet Explorer 11, or Mozilla Firefox, you can skip this step.
+    - If you already have a modern version of Google Chrome, Microsoft Edge (Chromium), Internet Explorer 11, Mozilla Firefox, or any other modern web browser, you can skip this step.
     - Otherwise, it is recommended to install any of these browser(s). You might need them for day-to-day browsing activities, so think about it!
 3. A web server
     - For those who are new to SQL-based website development, [XAMPP](https://www.apachefriends.org/index.html) and [WampServer](https://www.wampserver.com/en/) are two very popular choices. You can install any one of them and get started.
@@ -44,14 +44,6 @@ If you face any issues while setting up your development environment, open a sui
 
 4. Open a web browser, and type `localhost`. If a welcome screen appears, then your local web server was successfully installed.
 
-5. Navigate to PHPMyAdmin (This instruction applies if you have PHPMyAdmin, XAMPP or WampServer installed). Otherwise, open your SQL Database manager.
+5. Go to `localhost/VirtualElections/src/db/dbsetup.php` to setup your database.
 
-6. Go to 'Import'. We have to import the database. 
- 
-7. Navigate to the project directory and go to `\src\db\virtualelection.sql`. This is where our database is stored. Leave all other settings unchanged (for PHPMyAdmin, otherwise, it depends on your SQL Database manager) and select `Go`. (Import the database).
-
-8. Verify that the database is imported by checking if there is a database called `virtualelection`. If you can see the database (assuming that you don't already have a database called `virtualelection` before all this setup), the import is successful.
-
-9. From the project directory, go to `\src\db\` and verify that all database details in `dbconfig.php` and the name of each table in `tablesconfig.php` is correct. If not, change the details as required.
-
-10. Type `localhost/VirtualElections/src/index.html` in the address bar of your browser (the location of the repository, assuming that the folder is called `VirtualElections`. If you can see the main page, then you're all ready!
+6. Go to `localhost/VirtualElections/src` to get started.
