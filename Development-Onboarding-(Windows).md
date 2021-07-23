@@ -44,6 +44,4 @@ If you face any issues while setting up your development environment, open a sui
 
 4. Open a web browser, and type `localhost`. If a welcome screen appears, then your local web server was successfully installed.
 
-5. Go to `localhost/VirtualElections/src/db/dbsetup.php` to setup your database.
-
-6. Go to `localhost/VirtualElections/src` to get started.
+5. Go to `localhost/VirtualElections/src/admin/getstarted.html` and follow the instructions in that page.
