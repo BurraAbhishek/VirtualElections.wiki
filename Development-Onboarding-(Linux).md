@@ -33,10 +33,7 @@ In this example, we will assume that XAMPP was used. Instructions will vary depe
 7. Either download this repository or clone this repository using `$ git clone https://github.com/BurraAbhishek/VirtualElections.git`
 8. To start XAMPP, the command is `sudo /opt/lampp/lampp start`.
 9. Now go to `localhost/<Repository>/src/main.html`. Replace `<Repository>` with the name of the repository stored in htdocs.
-10. Go to `localhost/VirtualElections/src/db/dbsetup.php` to setup your database.
-11. Go to `localhost/VirtualElections/src` to get started.
-
-If all goes well, you'll see a home page. Don't forget to customize the body as much as you want!
+10. Go to `localhost/<Repository>/src/admin/getstarted.html` and follow the instructions in that page.
 
 To stop the XAMPP webserver, the command is `sudo /opt/lampp/lampp stop`.
 
