@@ -10,7 +10,7 @@ If you face any issues while setting up your development environment, open a sui
 * A `text editor` for writing code. Notepad is sufficient.
 * A `web browser` to run the application. A modern web browser like Google Chrome, Mozilla Firefox, or Microsoft Edge is recommended. If you are using Internet Explorer, note that only Internet Explorer 11 is supported because other versions do not support CSS flexbox.
 * A `web server` to host the web application. This application won't work on the `file:///` protocol because it uses a database. You can run this application locally using `localhost`. 
-* Modern versions of `PHP`.
+* `PHP` >= PHP7
 * An `SQL database`, because the database is an SQL database. 
 * `git`, if you want to write code for this application
 
