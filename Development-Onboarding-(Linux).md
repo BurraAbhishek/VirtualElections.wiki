@@ -5,7 +5,7 @@ The following instructions outline how to set up your development environment on
 * A `text editor` for writing code.
 * A `web browser` to run the application. A modern web browser like Google Chrome or Mozilla Firefox is recommended.
 * A `web server` to host the web application. This application won't work on the `file:///` protocol because it uses a database. You can run this application locally using `localhost`. 
-* Modern versions of `PHP`.
+* `PHP` >= PHP7
 * An `SQL database`, because the database is an SQL database. 
 * `git`, if you want to write code for this application
 
