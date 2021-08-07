@@ -44,4 +44,5 @@ If you face any issues while setting up your development environment, open a sui
 
 4. Open a web browser, and type `localhost`. If a welcome screen appears, then your local web server was successfully installed.
 
-5. Go to `localhost/VirtualElections/src/admin/getstarted.html` and follow the instructions in that page.
+5. Now go to `localhost/<Repository>/src/index.html`. Replace `<Repository>` with the name of the repository stored in htdocs. You should be able to see the homepage.
+6. Go to `localhost/<Repository>/src/admin/getstarted.html` and follow the instructions in that page.
